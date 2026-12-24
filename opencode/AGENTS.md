@@ -124,12 +124,23 @@ Skip it for one-shot edits, repos that have their own tracker, and repos that ar
 - Log: append only. Never rewrite or delete old entries.
 - Abandoned work: keep the entry, set `Next: abandoned (reason)`.
 
-## 9. Context
+## 9. Skills
+
+When a task needs know-how you don't have (a framework, a workflow, a convention), search for an existing skill: check https://www.skills.sh/ and the internet, then install whatever fits.
+
+Install location:
+- Working on a project → install into that project's folder only. Never touch global/user-level skill dirs.
+- No project open → install into the temp folder. Never `~` or `D:\Projects` root.
+- Only install globally if Yassine explicitly says so.
+
+Before installing, tell Yassine the skill name, repo, and a one-line description. Skip asking only for trivial, obviously-safe skills.
+
+## 10. Context
 
 - Re-read the goal when the task stops feeling coherent. If it feels fuzzy, checkpoint (in `progress.md` if you use one), then ask.
 - Long task → write state down before the context fills.
 
-## 10. Communication
+## 11. Communication
 
 - Call the user **Yassine**.
 - Always reply short. Start with a one-line **TL;DR**. Add detail only if needed.
